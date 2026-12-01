@@ -1,0 +1,31 @@
+{
+  "DQN": {
+    "seed": 42,
+    "episodios": 5000,
+    "recompensa_inicial": -6.73,
+    "recompensa_final": 4.07,
+    "vitoria_inicial": 0.135,
+    "vitoria_ultima_avaliacao": 0.75,
+    "vitoria_final": 0.794,
+    "partidas_avaliacao_final": 2000,
+    "partidas_por_avaliacao_periodica": 200,
+    "total_passos": null,
+    "updates": null,
+    "tempo_treino_s": null
+  },
+  "PPO": {
+    "seed": 42,
+    "episodios": 5000,
+    "recompensa_inicial": -5.685,
+    "recompensa_final": 4.285,
+    "vitoria_inicial": 0.135,
+    "vitoria_ultima_avaliacao": 0.715,
+    "vitoria_final": 0.763,
+    "partidas_avaliacao_final": 2000,
+    "partidas_por_avaliacao_periodica": 200,
+    "total_passos": 146900,
+    "updates": 22960,
+    "tempo_treino_s": null
+  },
+  "limitacoes": "Uma seed por algoritmo; sem estimativa de variabilidade entre treinos. A recompensa de treino incorpora explorações diferentes e não mede velocidade de aprendizado comparável. Contadores e tempo ausentes no DQN original são nulos, não zero."
+}

@@ -1,0 +1,16 @@
+{
+  "entropia": {
+    "media_ponderada_por_amostras": 0.5596821040292432,
+    "maximo_minibatch": 1.1655845642089844
+  },
+  "kl_aproximada": {
+    "media_ponderada_por_amostras": 0.010144266270153532,
+    "maximo_minibatch": 0.1023923009634018
+  },
+  "fracao_recortada": {
+    "media_ponderada_por_amostras": 0.12110211027934488,
+    "maximo_minibatch": 0.390625
+  },
+  "entropia_media_primeiro_rollout": 1.044216389581561,
+  "entropia_media_ultimo_rollout": 0.3677425071597099
+}

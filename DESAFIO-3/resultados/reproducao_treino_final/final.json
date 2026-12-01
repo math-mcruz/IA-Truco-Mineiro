@@ -1,0 +1,9 @@
+{
+  "semente_treinamento": 42,
+  "episodios": 5000,
+  "partidas": 2000,
+  "taxa_vitoria": 0.763,
+  "proveniencia": "PPO treinado do zero; Gymnasium: 1.4.0; PyTorch: 2.15.0+cu132",
+  "total_passos": 146900,
+  "updates": 22960
+}

@@ -1,0 +1,22 @@
+{
+  "seed": 42,
+  "episodios": 5000,
+  "partidas_avaliacao_final": 2000,
+  "partidas_por_avaliacao_periodica": 200,
+  "rollout": 1024,
+  "recompensa_escala": "1/12",
+  "gamma": 0.99,
+  "lote": 64,
+  "epocas": 10,
+  "gae_lambda": 0.95,
+  "clip": 0.2,
+  "entropia": 0.01,
+  "coef_critic": 0.5,
+  "learning_rate": 0.0003,
+  "grad_clip": 0.5,
+  "intervalo_avaliacao": 500,
+  "torch": "2.10.0+cpu",
+  "numpy": "2.3.5",
+  "python": "3.13.5",
+  "gymnasium": "compatibilidade local mínima, pacote não instalado"
+}

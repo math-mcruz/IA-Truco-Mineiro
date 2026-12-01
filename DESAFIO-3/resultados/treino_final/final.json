@@ -1,0 +1,9 @@
+{
+  "semente_treinamento": 42,
+  "episodios": 5000,
+  "partidas": 2000,
+  "taxa_vitoria": 0.763,
+  "proveniencia": "Execução real PPO do zero; camada Gymnasium mínima local (ver README). Confirmar com Gymnasium instalado.",
+  "total_passos": 146900,
+  "updates": 22960
+}
